@@ -1,5 +1,5 @@
 ---
-title: "Nelson : Tome 25"
+title: "Nelson : Mauvaise graine"
 collection: portfolio
 permalink: /portfolio/nelson_tome_25
 excerpt: "<img src='../dedicace/nelson_tome_25.jpg'>"

@@ -1,5 +1,5 @@
 ---
-title: "Tokyo Mystery Céfa : La disparue d'Akiba"
+title: "Tokyo Mystery Café : La disparue d'Akiba"
 collection: portfolio
 permalink: /portfolio/tokyo_mystery_cafe_tome_1
 excerpt: "<img src='../dedicace/tokyo_mystery_cafe_tome_1.jpg'>"

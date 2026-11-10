@@ -1,18 +1,23 @@
-[tool.poetry]
+[project]
 name = "quentin62-github-io"
 version = "0.1.0"
 description = ""
-authors = ["Quentin Grimonprez <qgrimonprez@diagrams-technologies.com>"]
-readme = "README.md"
-package-mode = false
-
-[tool.poetry.dependencies]
-python = "^3.12"
-pandas = "^2.2.3"
-
-[tool.poetry.group.dev.dependencies]
-ipython = "^8.30.0"
+authors = [
+    {name = "Quentin Grimonprez",email = "quentin.grimonprez@dv-group.com"}
+]
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "pandas (>=2.2.3,<3.0.0)",
+]
 
 [build-system]
-requires = ["poetry-core"]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
+
+[dependency-groups]
+dev = [
+    "ipython (>=9.16.0,<10.0.0)"
+]
