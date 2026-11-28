@@ -3,7 +3,7 @@ title: "Disney/glénat : Mickey all stars"
 collection: portfolio
 permalink: /portfolio/mickey_all_stars
 excerpt: "<img src='../dedicace/mickey_all_stars.jpg'>"
-date: 2026-06-26
+date: 2026-11-22
 ---
 
 Dédicace de : Jean-Philippe Peyraud (Lille, 2025)
@@ -15,6 +15,8 @@ Dédicace de : Johan Pilet (Valenciennes, 2024)<br>Signature
 Dédicace de : Batem (Valenciennes, 2024)<br>Signature
 
 Dédicace de : Lapone (Valenciennes, 2024)
+
+Dédicace de : Fabrice Parme (Valenciennes, 2026)
 
 Dédicace de : Mathilde Domecq (Lille, 2025)
 
