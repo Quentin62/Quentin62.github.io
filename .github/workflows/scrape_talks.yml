@@ -13,6 +13,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write           # This workflow pushes to the repository
 
     steps:
     - uses: actions/checkout@v7
